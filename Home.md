@@ -21,3 +21,7 @@ Players may not end their move on a square they already occupy. If the advance o
 Pachisi was rediscovered in India by the 6th century. The earliest evidence of this game evolution in India is the depiction of boards on the caves of Ellora. Even Pachisi was evolved from a very ancient game of Chausar played in the times of epic Mahabharata (Kurukshetra War time) about 10 century BCE. This game was played between the pandavas and kauravas. Latest version as we describe as Ludo, was played by the Mughal emperors of India; a notable example is Akbar.
 
 Pachisi was modified to use a cubic die with dice cup and patented as "Ludo" in England in 1896. The Royal Navy took Ludo and converted it into the board game Uckers.
+
+### USEFUL LINKS
+* https://en.wikipedia.org/wiki/Ludo_(board_game)
+* https://play.google.com/store/apps/details?id=com.blacklightsw.ludo&hl=en_US
